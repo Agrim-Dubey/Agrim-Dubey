@@ -1,12 +1,10 @@
 <div align="center">
 
 <!-- HERO WAVE BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e1b4b,70:0f172a,100:0d1117&height=200&section=header&text=Agrim%20Dubey&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Backend%20%26%20Distributed%20Systems%20%E2%80%A2%20DevOps&descSize=19&descAlignY=63&descColor=7dd3fc" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e1b4b&height=190&section=header&text=Agrim%20Dubey&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Backend%20%26%20Distributed%20Systems%20%E2%80%A2%20DevOps&descSize=18&descAlignY=65" width="100%"/>
 
 <!-- ANIMATED TYPING TAGLINE -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=AI+%26+ML+Systems+Engineer;Backend+Architecture+%7C+Python+%E2%80%A2+Go+%E2%80%A2+Rust;Cloud-Native+DevOps+%26+Infrastructure+Automation;High-Throughput+APIs%2C+Agents+%26+Microservices;Competitive+Programming+%7C+C%2B%2B" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+%26+ML+Systems+Engineer;Backend+Architecture+%7C+Python+%E2%80%A2+Go+%E2%80%A2+Rust;Cloud-Native+DevOps+%26+Infrastructure+Automation;High-Throughput+APIs%2C+Agents+%26+Microservices;Competitive+Programming+%7C+C%2B%2B" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -19,7 +17,7 @@
 <br/><br/>
 
 <!-- FEATURED NEON ATMOSPHERE BANNER -->
-<img src="./Neon%20Rain%20Delivery%20Ride.gif" width="78%" alt="Neon Rain Delivery Ride" />
+<img src="./Neon%20Rain%20Delivery%20Ride.gif" width="100%" alt="Neon Rain Delivery Ride" />
 
 </div>
 
@@ -31,34 +29,20 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="middle">
 
-```yaml
-name: Agrim Dubey
-role: AI Engineer | Backend | DevOps
-languages:
-  primary: [Python, Go, Rust]
-  systems_cp: [C++, C]
-  web: [JavaScript, TypeScript]
-focus:
-  - AI Agents, RAG & LLM Pipelines
-  - Distributed Backends & High-Scale APIs
-  - Kubernetes, IaC & Observability
-  - Competitive Programming & Algorithms
-status: Building cool systems & open to collab ⚡
-```
+### `whoami` → **AI, Backend & DevOps Engineer**
 
-- 🤖 **AI & Machine Learning**: Engineering intelligent agents, LLM-powered workflows, and scalable ML inference pipelines.
-- ⚡ **Backend & Distributed Systems**: Building low-latency microservices and event-driven architectures in **Go**, **Rust**, and **Python**.
-- ☁️ **DevOps & Cloud-Native**: Automating infrastructure, CI/CD, and observability across **Docker**, **Kubernetes**, and **Terraform**.
-- 💻 **Competitive Programming**: Sharpening algorithmic thinking and data structures in **C/C++**.
-- 🌐 **Frontend**: Crafting clean, responsive interfaces with **Next.js**, **React**, and **Tailwind CSS**.
+- 🤖 **AI & ML** — Intelligent agents, RAG & LLM pipelines
+- ⚡ **Backend** — High-throughput APIs in **Python**, **Go** & **Rust**
+- ☁️ **DevOps** — **Docker**, **Kubernetes**, **Terraform** & CI/CD
+- 💻 **CP** — Algorithms & data structures in **C / C++**
+- 🌐 **Frontend** — **Next.js**, **React** & **Tailwind CSS**
+- 📫 **Reach me** — [`agrimdubey37@gmail.com`](mailto:agrimdubey37@gmail.com)
 
    </td>
-   <td width="42%" align="center" valign="middle">
-     <img src="./giphy%20%281%29.gif" width="100%" alt="Developer Animation" />
-     <br/><br/>
-     <sub><i>"Talk is cheap. Show me the code — and the metrics."</i></sub>
+   <td width="45%" align="center" valign="middle">
+     <img src="./giphy%20%281%29.gif" width="420" alt="Developer Animation" />
    </td>
  </tr>
 </table>
