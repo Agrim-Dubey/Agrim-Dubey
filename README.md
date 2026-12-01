@@ -11,7 +11,7 @@
 <br/><br/>
 
 <!-- FEATURED NEON ATMOSPHERE BANNER -->
-<img src="./Neon%20Rain%20Delivery%20Ride.gif" width="100%" alt="Neon Rain Delivery Ride" />
+<img src="./assets/neon-banner.gif" width="100%" alt="Neon Rain Delivery Ride" />
 
 </div>
 
