@@ -1,18 +1,12 @@
 <div align="center">
 
 <!-- HERO WAVE BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e1b4b&height=190&section=header&text=Agrim%20Dubey&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Backend%20%26%20Distributed%20Systems%20%E2%80%A2%20DevOps&descSize=18&descAlignY=65" width="100%"/>
+<img src="./assets/header.svg" width="100%" alt="Agrim Dubey — AI Engineer • Backend & Distributed Systems • DevOps" />
+
+<br/>
 
 <!-- ANIMATED TYPING TAGLINE -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+%26+ML+Systems+Engineer;Backend+Architecture+%7C+Python+%E2%80%A2+Go+%E2%80%A2+Rust;Cloud-Native+DevOps+%26+Infrastructure+Automation;High-Throughput+APIs%2C+Agents+%26+Microservices;Competitive+Programming+%7C+C%2B%2B" alt="Typing SVG" />
-
-<br/><br/>
-
-<!-- SOCIAL & PROFILE BADGES -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agrim-dubey-0371aa378)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agrimdubey37@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Agrim-Dubey)
-[![Profile Views](https://komarev.com/ghpvc/?username=Agrim-Dubey&label=Profile%20Views&color=7C3AED&style=for-the-badge)](https://github.com/Agrim-Dubey)
 
 <br/><br/>
 
@@ -23,7 +17,7 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:38bdf8,100:0d1117&height=3" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 👨‍💻 About Me
 
@@ -47,7 +41,7 @@
  </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Core Engineering Pillars
 
@@ -62,7 +56,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:38bdf8,100:0d1117&height=3" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -124,7 +118,7 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Analytics
 
@@ -165,7 +159,7 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:38bdf8,100:0d1117&height=3" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📫 Let's Connect
 
@@ -183,4 +177,4 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e1b4b,70:0f172a,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="./assets/footer.svg" width="100%" alt="" />

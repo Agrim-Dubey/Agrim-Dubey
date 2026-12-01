@@ -1,0 +1,25 @@
+<svg width="1200" height="100" viewBox="0 0 1200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#151936" />
+      <stop offset="100%" stop-color="#0B132B" />
+    </linearGradient>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="100" rx="12" fill="url(#footBg)" />
+  <path d="M0,45 C300,85 520,15 820,55 C1000,78 1110,35 1200,50 L1200,100 L0,100 Z" fill="url(#footWave)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M0,45 C300,85 520,15 820,55 C1000,78 1110,35 1200,50 L1200,100 L0,100 Z;
+      M0,55 C280,20 540,85 800,45 C1010,20 1120,75 1200,45 L1200,100 L0,100 Z;
+      M0,45 C300,85 520,15 820,55 C1000,78 1110,35 1200,50 L1200,100 L0,100 Z" />
+  </path>
+  <text x="600" y="44" text-anchor="middle" fill="#94A3B8" font-family="'Fira Code', ui-monospace, monospace" font-size="14" font-weight="500">
+    ⚡ Built with Python, Go, Rust &amp; Cloud-Native Craftsmanship
+  </text>
+  <rect x="0.5" y="0.5" width="1199" height="99" rx="12" stroke="#38BDF8" stroke-opacity="0.18" />
+</svg>
